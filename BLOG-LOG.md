@@ -368,3 +368,12 @@ One entry per blog run, newest at the bottom. See `BLOG-PLAYBOOK.md`, section 9.
 - Photo: Tree over Jose F. Porto Lane, Toronto, June 2026.jpg by Qviri, CC BY-SA 4.0, Wikimedia Commons; cropped 3:2, 1920 by 1280, about 400 KB. A parked car's plate is small and not legible at display sizes
 - Reserves: yonge-and-eglinton 2026-11-30, toronto-home-value-estimator 2026-12-02, toronto-private-tree-permit 2026-12-04
 - Needs owner attention: yonge-and-eglinton's queue recheck items (Midtown zoning appeal status, policy 7.1 unit mix, Eglinton bus routes) must be re-read on Nov 30 before it goes out
+
+## 2026-11-30, published yonge-and-eglinton (Monday routine run with Claude Code)
+
+- Released the reserve draft yonge-and-eglinton (slot 2026-11-30). No post dated today was live beforehand (URL 404 and not in the sitemap). Draft flag removed; published date already 2026-11-30. Keyphrase: yonge and eglinton (Search Console export of 2026-11-24: 27 impressions at position 36.81 for the query; the /yonge-eglinton-toronto/ guide has 251 impressions; query and page tables are not joined, so the match was judged on the topic itself)
+- Re-checked 2026-11-30: City of Toronto Midtown Zoning Review (modified June 2, 2026): over 72,000 residents and 33,000 jobs, By-law 63-2024 adopted February 7, 2024, By-law 595-2022 in force by the August 2024 Tribunal decision except lands still under appeal. TTC Eglinton Station: accessible, 8 elevators, parking not available, routes 13, 34, 61, 74, 97, 103, 320, 334, 354. OPA 405 comparison PDF returns 200. All match the post
+- New reserve: first-property-tax-bill-toronto for Monday 2026-12-07 (first-time buyers). Keyphrase: first property tax bill toronto. Sources opened 2026-11-30 on toronto.ca: Buying, Selling or Moving (modified August 13, 2026); Property Tax Lookup; Property Tax Due Dates (modified June 30, 2026; 2026 dates are given as past, with a pointer to the page for 2027); Property Tax. No dollar fees in the post (they change January 1); it links to the closing costs post. Different angle from closing-day-ontario-toronto and toronto-property-tax, which give this one bullet each
+- Photo: Homes on Cecil Street in Toronto, October 12 2026 (02).jpg by Dillan Payne, CC BY-SA 4.0, Wikimedia Commons; 1920 by 1280
+- Reserves: toronto-home-value-estimator 2026-12-02, toronto-private-tree-permit 2026-12-04, first-property-tax-bill-toronto 2026-12-07
+- Needs owner attention: none. On Dec 7 re-read the City's due dates page; if the 2027 interim dates are posted, add them

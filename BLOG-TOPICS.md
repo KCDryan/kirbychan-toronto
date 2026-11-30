@@ -80,6 +80,7 @@ status certificates already have posts. Link to them rather than covering them a
 - [ ] The minimum down payment in Ontario and where it can come from | buying | first time home buyer ontario down payment
 - [ ] Are Toronto condo prices falling? What TRREB's figures show | market | toronto condo prices falling
 - [x] Buying a house with a legal basement apartment in Toronto | buying | legal basement apartment toronto | legal-basement-apartment-toronto
+- [ ] First property tax bill in Toronto: what a new owner sets up after closing | buying | first property tax bill toronto | first-property-tax-bill-toronto (reserve, 2026-12-07)
 
 ## Tuesday: estates and probate in Toronto
 
