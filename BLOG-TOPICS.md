@@ -99,7 +99,8 @@ page opened during the run. Posts may set `guide: selling-an-estate-home-toronto
 - [ ] Taxes when you sell a house in Ontario: what applies and what does not | costs-and-taxes | selling a house in ontario taxes
 - [ ] Seller disclosure when selling a house in Ontario | selling | selling a house in ontario
 - [ ] How real estate commission works when you sell in Ontario | selling | selling a house in ontario commission
-- [ ] Toronto home value estimators: what the online figures miss | selling | toronto home value estimator
+- [x] Toronto home value estimators: what the online figures miss | selling | toronto home value estimator | toronto-home-value-estimator
+- [ ] Selling a house in winter in Toronto: pipes, snow, showings and the Vacant Home Tax | selling | selling a house in winter toronto | selling-a-house-in-winter-toronto (reserve, 2026-12-09)
 - [ ] Toronto home appraisal: what an appraiser looks at | selling | toronto home appraisal
 - [x] Selling a Toronto house with an open building permit | selling | open building permit toronto | open-building-permit-toronto-selling-house
 
