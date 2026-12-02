@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-01T00:02:02.945Z",
+  "updated": "2026-12-02T08:55:08.534Z",
   "toronto": {
-    "total": 8897,
-    "bungalow": 612,
-    "condo": 4752,
-    "townhouse": 835,
-    "house": 2901
+    "total": 8443,
+    "bungalow": 587,
+    "condo": 4513,
+    "townhouse": 788,
+    "house": 2757
   },
   "areas": {
     "downtown-waterfront": {
-      "total": 778,
+      "total": 739,
       "bungalow": 0,
-      "condo": 747,
-      "townhouse": 12,
+      "condo": 711,
+      "townhouse": 10,
       "house": 2
     },
     "willowdale": {
-      "total": 348,
-      "bungalow": 11,
-      "condo": 222,
-      "townhouse": 32,
-      "house": 90
+      "total": 332,
+      "bungalow": 10,
+      "condo": 211,
+      "townhouse": 29,
+      "house": 87
     },
     "bayview-village": {
-      "total": 182,
-      "bungalow": 13,
-      "condo": 121,
-      "townhouse": 16,
-      "house": 43
+      "total": 174,
+      "bungalow": 12,
+      "condo": 117,
+      "townhouse": 15,
+      "house": 40
     },
     "lawrence-park": {
-      "total": 96,
+      "total": 94,
       "bungalow": 2,
-      "condo": 27,
+      "condo": 25,
       "townhouse": 0,
       "house": 64
     },
     "rosedale": {
-      "total": 92,
+      "total": 89,
       "bungalow": 0,
-      "condo": 36,
-      "townhouse": 8,
-      "house": 36
+      "condo": 35,
+      "townhouse": 9,
+      "house": 33
     },
     "the-annex": {
-      "total": 198,
+      "total": 190,
       "bungalow": 0,
-      "condo": 149,
-      "townhouse": 15,
-      "house": 24
+      "condo": 144,
+      "townhouse": 14,
+      "house": 23
     },
     "yonge-eglinton": {
-      "total": 211,
+      "total": 187,
       "bungalow": 0,
-      "condo": 186,
+      "condo": 164,
       "townhouse": 5,
-      "house": 15
+      "house": 14
     },
     "don-mills": {
-      "total": 145,
+      "total": 133,
       "bungalow": 14,
-      "condo": 68,
-      "townhouse": 6,
-      "house": 68
+      "condo": 61,
+      "townhouse": 4,
+      "house": 65
     },
     "leaside": {
-      "total": 29,
+      "total": 28,
       "bungalow": 1,
       "condo": 6,
       "townhouse": 2,
-      "house": 21
-    },
-    "mount-pleasant-east": {
-      "total": 41,
-      "bungalow": 0,
-      "condo": 17,
-      "townhouse": 1,
       "house": 20
     },
-    "riverdale": {
-      "total": 90,
+    "mount-pleasant-east": {
+      "total": 39,
       "bungalow": 0,
-      "condo": 43,
-      "townhouse": 22,
-      "house": 18
+      "condo": 16,
+      "townhouse": 1,
+      "house": 19
+    },
+    "riverdale": {
+      "total": 80,
+      "bungalow": 0,
+      "condo": 41,
+      "townhouse": 20,
+      "house": 12
     },
     "guildwood": {
-      "total": 28,
+      "total": 26,
       "bungalow": 6,
       "condo": 9,
-      "townhouse": 1,
-      "house": 18
+      "townhouse": 0,
+      "house": 17
     },
     "the-beaches": {
-      "total": 64,
+      "total": 60,
       "bungalow": 0,
       "condo": 21,
-      "townhouse": 3,
-      "house": 31
+      "townhouse": 2,
+      "house": 29
     },
     "danforth": {
       "total": 47,
@@ -107,32 +107,32 @@
       "house": 42
     },
     "agincourt": {
-      "total": 109,
+      "total": 106,
       "bungalow": 5,
       "condo": 54,
-      "townhouse": 12,
-      "house": 35
+      "townhouse": 11,
+      "house": 34
     },
     "mimico": {
-      "total": 259,
-      "bungalow": 4,
-      "condo": 206,
-      "townhouse": 16,
-      "house": 23
+      "total": 249,
+      "bungalow": 5,
+      "condo": 194,
+      "townhouse": 17,
+      "house": 24
     },
     "islington-village": {
-      "total": 227,
-      "bungalow": 18,
-      "condo": 149,
-      "townhouse": 15,
-      "house": 56
+      "total": 212,
+      "bungalow": 17,
+      "condo": 138,
+      "townhouse": 14,
+      "house": 53
     },
     "high-park": {
-      "total": 94,
-      "bungalow": 1,
+      "total": 92,
+      "bungalow": 2,
       "condo": 61,
       "townhouse": 1,
-      "house": 20
+      "house": 21
     }
   },
   "complete": true
