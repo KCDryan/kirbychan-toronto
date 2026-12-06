@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T19:13:38.049Z",
+  "updated": "2026-12-06T19:14:57.053Z",
   "toronto": {
-    "total": 8296,
-    "bungalow": 563,
-    "condo": 4448,
-    "townhouse": 775,
-    "house": 2688
+    "total": 8287,
+    "bungalow": 562,
+    "condo": 4452,
+    "townhouse": 774,
+    "house": 2679
   },
   "areas": {
     "downtown-waterfront": {
@@ -16,9 +16,9 @@
       "house": 1
     },
     "willowdale": {
-      "total": 335,
-      "bungalow": 12,
-      "condo": 213,
+      "total": 334,
+      "bungalow": 13,
+      "condo": 212,
       "townhouse": 29,
       "house": 88
     },
@@ -37,11 +37,11 @@
       "house": 61
     },
     "rosedale": {
-      "total": 87,
+      "total": 86,
       "bungalow": 0,
       "condo": 34,
       "townhouse": 7,
-      "house": 32
+      "house": 31
     },
     "the-annex": {
       "total": 186,
@@ -59,10 +59,10 @@
     },
     "don-mills": {
       "total": 130,
-      "bungalow": 15,
-      "condo": 57,
+      "bungalow": 14,
+      "condo": 58,
       "townhouse": 4,
-      "house": 66
+      "house": 65
     },
     "leaside": {
       "total": 28,
@@ -72,9 +72,9 @@
       "house": 20
     },
     "mount-pleasant-east": {
-      "total": 39,
+      "total": 40,
       "bungalow": 0,
-      "condo": 16,
+      "condo": 17,
       "townhouse": 1,
       "house": 19
     },
@@ -107,16 +107,16 @@
       "house": 39
     },
     "agincourt": {
-      "total": 106,
+      "total": 105,
       "bungalow": 4,
       "condo": 56,
-      "townhouse": 11,
+      "townhouse": 10,
       "house": 32
     },
     "mimico": {
       "total": 250,
       "bungalow": 5,
-      "condo": 194,
+      "condo": 195,
       "townhouse": 17,
       "house": 24
     },
@@ -129,7 +129,7 @@
     },
     "high-park": {
       "total": 87,
-      "bungalow": 2,
+      "bungalow": 1,
       "condo": 58,
       "townhouse": 1,
       "house": 18
