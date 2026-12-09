@@ -80,7 +80,7 @@ status certificates already have posts. Link to them rather than covering them a
 - [ ] The minimum down payment in Ontario and where it can come from | buying | first time home buyer ontario down payment
 - [ ] Are Toronto condo prices falling? What TRREB's figures show | market | toronto condo prices falling
 - [x] Buying a house with a legal basement apartment in Toronto | buying | legal basement apartment toronto | legal-basement-apartment-toronto
-- [ ] First property tax bill in Toronto: what a new owner sets up after closing | buying | first property tax bill toronto | first-property-tax-bill-toronto (reserve, 2026-12-07)
+- [ ] First property tax bill in Toronto: what a new owner sets up after closing | buying | first property tax bill toronto | first-property-tax-bill-toronto (reserve, moved to 2026-12-14)
 
 ## Tuesday: estates and probate in Toronto
 
@@ -100,7 +100,7 @@ page opened during the run. Posts may set `guide: selling-an-estate-home-toronto
 - [ ] Seller disclosure when selling a house in Ontario | selling | selling a house in ontario
 - [ ] How real estate commission works when you sell in Ontario | selling | selling a house in ontario commission
 - [x] Toronto home value estimators: what the online figures miss | selling | toronto home value estimator | toronto-home-value-estimator
-- [ ] Selling a house in winter in Toronto: pipes, snow, showings and the Vacant Home Tax | selling | selling a house in winter toronto | selling-a-house-in-winter-toronto (reserve, 2026-12-09)
+- [x] Selling a house in winter in Toronto: pipes, snow, showings and the Vacant Home Tax | selling | selling a house in winter toronto | selling-a-house-in-winter-toronto
 - [ ] Toronto home appraisal: what an appraiser looks at | selling | toronto home appraisal
 - [x] Selling a Toronto house with an open building permit | selling | open building permit toronto | open-building-permit-toronto-selling-house
 
@@ -127,7 +127,7 @@ buy first.
 - [ ] Willowdale West or Lawrence Park North: detached houses on Line 1 compared | neighbourhoods | willowdale real estate
 - [ ] Toronto house prices in 2026: detached and semi-detached month by month | market | toronto house prices 2026
 - [x] Toronto basement flooding subsidy: what a move up buyer checks on a house | buying | basement flooding subsidy toronto | basement-flooding-subsidy-toronto
-- [ ] Toronto private tree permit: what a move up buyer checks before planning an addition | buying | toronto private tree permit | toronto-private-tree-permit (reserve, 2026-12-04)
+- [x] Toronto private tree permit: what a move up buyer checks before planning an addition | buying | toronto private tree permit | toronto-private-tree-permit
 
 ## Saturday: writer's choice
 

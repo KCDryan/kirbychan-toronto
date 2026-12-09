@@ -386,3 +386,12 @@ One entry per blog run, newest at the bottom. See `BLOG-PLAYBOOK.md`, section 9.
 - Photo: Sumach row houses Snow 2022.jpg by Dm74tor, CC BY-SA 4.0, Wikimedia Commons (Corktown, January 14, 2022); cropped to 3:2, 1170 by 780, about 125 KB, three house numbers blurred
 - Reserves: toronto-private-tree-permit 2026-12-04, first-property-tax-bill-toronto 2026-12-07, selling-a-house-in-winter-toronto 2026-12-09
 - Needs owner attention: none. On Dec 9 re-read the snow clearing and Vacant Home Tax pages before release
+
+## 2026-12-09, published selling-a-house-in-winter-toronto (Wednesday routine run with Claude Code)
+
+- Released the reserve draft selling-a-house-in-winter-toronto (slot 2026-12-09). No post dated today was live beforehand (URL 404 and not in the sitemap). Draft flag removed; added the closing section with the brokerage line. Keyphrase: selling a house in winter toronto
+- Re-checked 2026-12-09 on toronto.ca (all six source links return 200): frozen pipes (8°C, City and owner split at the property line, no open flame); sidewalk clearing (2 cm, 12 hours, 24 hours, $500 fine plus $110 surcharge); windrow clearing; Vacant Home Tax (three per cent of CVA, 2026 declaration by April 30, 2027, transfer of ownership exemption); 21°C from October 1 to May 15. All unchanged
+- The Monday 2026-12-07 slot was missed: first-property-tax-bill-toronto was still a draft. Moved to Monday 2026-12-14. Its four source links return 200 and the City's due dates page (modified June 30, 2026) still lists only 2026 dates
+- Reserves: toronto-home-energy-loan-program 2026-12-11, first-property-tax-bill-toronto 2026-12-14, sold-house-prices-toronto 2026-12-16 (new, see NOTES)
+- Needs owner attention: none
+
