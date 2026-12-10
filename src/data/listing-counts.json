@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-08T22:20:29.376Z",
+  "updated": "2026-12-10T01:27:10.781Z",
   "toronto": {
-    "total": 8211,
-    "bungalow": 559,
-    "condo": 4441,
-    "townhouse": 759,
-    "house": 2635
+    "total": 8162,
+    "bungalow": 565,
+    "condo": 4408,
+    "townhouse": 760,
+    "house": 2624
   },
   "areas": {
     "downtown-waterfront": {
-      "total": 739,
+      "total": 737,
       "bungalow": 0,
-      "condo": 710,
+      "condo": 709,
       "townhouse": 10,
       "house": 1
     },
     "willowdale": {
-      "total": 331,
+      "total": 329,
       "bungalow": 13,
-      "condo": 213,
-      "townhouse": 27,
+      "condo": 210,
+      "townhouse": 28,
       "house": 86
     },
     "bayview-village": {
-      "total": 168,
+      "total": 169,
       "bungalow": 12,
-      "condo": 114,
+      "condo": 115,
       "townhouse": 14,
       "house": 38
     },
@@ -37,52 +37,52 @@
       "house": 61
     },
     "rosedale": {
-      "total": 82,
+      "total": 81,
       "bungalow": 0,
-      "condo": 32,
+      "condo": 31,
       "townhouse": 7,
       "house": 29
     },
     "the-annex": {
-      "total": 184,
+      "total": 180,
       "bungalow": 0,
-      "condo": 139,
-      "townhouse": 12,
-      "house": 24
+      "condo": 138,
+      "townhouse": 11,
+      "house": 23
     },
     "yonge-eglinton": {
-      "total": 185,
+      "total": 182,
       "bungalow": 0,
-      "condo": 161,
+      "condo": 158,
       "townhouse": 6,
       "house": 14
     },
     "don-mills": {
-      "total": 129,
+      "total": 126,
       "bungalow": 14,
-      "condo": 57,
+      "condo": 55,
       "townhouse": 4,
-      "house": 65
+      "house": 64
     },
     "leaside": {
-      "total": 28,
+      "total": 24,
       "bungalow": 1,
       "condo": 6,
       "townhouse": 2,
-      "house": 20
+      "house": 16
     },
     "mount-pleasant-east": {
-      "total": 41,
+      "total": 40,
       "bungalow": 0,
-      "condo": 19,
+      "condo": 18,
       "townhouse": 1,
       "house": 18
     },
     "riverdale": {
-      "total": 77,
+      "total": 78,
       "bungalow": 0,
       "condo": 40,
-      "townhouse": 20,
+      "townhouse": 21,
       "house": 11
     },
     "guildwood": {
@@ -93,46 +93,46 @@
       "house": 14
     },
     "the-beaches": {
-      "total": 55,
+      "total": 56,
       "bungalow": 0,
       "condo": 20,
-      "townhouse": 3,
+      "townhouse": 4,
       "house": 25
     },
     "danforth": {
-      "total": 40,
-      "bungalow": 7,
+      "total": 42,
+      "bungalow": 8,
       "condo": 0,
       "townhouse": 1,
-      "house": 38
+      "house": 39
     },
     "agincourt": {
       "total": 104,
       "bungalow": 4,
-      "condo": 57,
+      "condo": 58,
       "townhouse": 10,
-      "house": 30
+      "house": 29
     },
     "mimico": {
-      "total": 250,
+      "total": 249,
       "bungalow": 5,
-      "condo": 196,
-      "townhouse": 17,
-      "house": 23
+      "condo": 194,
+      "townhouse": 16,
+      "house": 25
     },
     "islington-village": {
-      "total": 215,
+      "total": 213,
       "bungalow": 18,
-      "condo": 139,
+      "condo": 136,
       "townhouse": 15,
-      "house": 52
+      "house": 54
     },
     "high-park": {
-      "total": 86,
+      "total": 82,
       "bungalow": 1,
-      "condo": 58,
+      "condo": 55,
       "townhouse": 1,
-      "house": 18
+      "house": 17
     }
   },
   "complete": true
