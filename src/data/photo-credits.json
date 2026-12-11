@@ -446,12 +446,12 @@
   {
     "slug": "first-property-tax-bill-toronto",
     "file": "blog/first-property-tax-bill-toronto",
-    "shows": "A row of older three-storey brick houses on Cecil Street in Toronto on a sunny autumn day, with a large street tree and City garbage and recycling bins at the foot of the front steps. Resized to 1920 by 1280.",
+    "shows": "A row of semi-detached houses with covered front porches at the corner of Strathmore and Dewhurst boulevards in Toronto under a grey sky, with a flower garden behind a low concrete wall. Resized and cropped to 1920 by 1280.",
     "author": "Dillan Payne (PascalHD)",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Homes_on_Cecil_Street_in_Toronto,_October_12_2026_(02).jpg",
-    "title": "Homes on Cecil Street in Toronto, October 12 2026 (02).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Homes_on_Strathmore_Blvd_in_Toronto,_September_19_2026_(02).jpg",
+    "title": "Homes on Strathmore Blvd in Toronto, September 19 2026 (02).jpg"
   },
   {
     "slug": "selling-a-house-in-winter-toronto",
@@ -482,5 +482,15 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Houses_on_Burlington_Street,_Toronto_2026.jpg",
     "title": "Houses on Burlington Street, Toronto 2026.jpg"
+  },
+  {
+    "slug": "street-permit-parking-toronto",
+    "file": "blog/street-permit-parking-toronto",
+    "shows": "A row of Victorian red brick houses with pointed gables and small front porches in Cabbagetown, Toronto, on a bright early spring day, with front gardens and no driveways. Cropped and resized to 1920 by 1280.",
+    "author": "Dillan Payne",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabbagetown,_Toronto,_March_27_2025_(02).jpg",
+    "title": "Cabbagetown, Toronto, March 27 2025 (02).jpg"
   }
 ]
