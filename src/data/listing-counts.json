@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-13T02:48:49.217Z",
+  "updated": "2026-12-14T02:26:43.832Z",
   "toronto": {
-    "total": 8057,
-    "bungalow": 558,
-    "condo": 4381,
+    "total": 8052,
+    "bungalow": 561,
+    "condo": 4378,
     "townhouse": 745,
-    "house": 2565
+    "house": 2562
   },
   "areas": {
     "downtown-waterfront": {
-      "total": 723,
+      "total": 719,
       "bungalow": 0,
-      "condo": 693,
+      "condo": 689,
       "townhouse": 10,
       "house": 2
     },
     "willowdale": {
       "total": 325,
       "bungalow": 13,
-      "condo": 211,
+      "condo": 212,
       "townhouse": 28,
-      "house": 82
+      "house": 81
     },
     "bayview-village": {
-      "total": 168,
+      "total": 167,
       "bungalow": 12,
-      "condo": 114,
+      "condo": 113,
       "townhouse": 14,
       "house": 38
     },
@@ -72,9 +72,9 @@
       "house": 19
     },
     "yonge-eglinton": {
-      "total": 179,
+      "total": 178,
       "bungalow": 0,
-      "condo": 156,
+      "condo": 155,
       "townhouse": 5,
       "house": 14
     },
@@ -100,30 +100,30 @@
       "house": 24
     },
     "danforth": {
-      "total": 40,
+      "total": 41,
       "bungalow": 7,
       "condo": 0,
       "townhouse": 1,
-      "house": 37
+      "house": 38
     },
     "agincourt": {
-      "total": 105,
+      "total": 106,
       "bungalow": 4,
       "condo": 60,
       "townhouse": 10,
-      "house": 28
+      "house": 29
     },
     "mimico": {
-      "total": 246,
+      "total": 245,
       "bungalow": 5,
-      "condo": 193,
+      "condo": 192,
       "townhouse": 15,
       "house": 25
     },
     "islington-village": {
-      "total": 209,
+      "total": 211,
       "bungalow": 17,
-      "condo": 135,
+      "condo": 137,
       "townhouse": 15,
       "house": 53
     },
