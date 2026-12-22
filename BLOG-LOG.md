@@ -395,3 +395,7 @@ One entry per blog run, newest at the bottom. See `BLOG-PLAYBOOK.md`, section 9.
 - Reserves: toronto-home-energy-loan-program 2026-12-11, first-property-tax-bill-toronto 2026-12-14, sold-house-prices-toronto 2026-12-16 (new, see NOTES)
 - Needs owner attention: none
 
+## 2026-12-22, publish run (held sold-house-prices-toronto)
+
+- 2026-12-22: held `sold-house-prices-toronto` (earliest queued draft, planned 2026-12-16); not published. Photo check, internal links (all 9 return 200), and primary sources (SCC Docket 37932, Competition Bureau TREB release, TRREB Nov 2026 Market Watch, TRREB MLS HPI, RECO Information Guide) all checked out, but the post failed the Step 3 editorial and technical gate. 3 drafts remain in the queue (fewer than 6): `sold-house-prices-toronto`, `street-permit-parking-toronto`, `lead-water-pipes-toronto-house`.
+- Needs owner attention: `sold-house-prices-toronto` held for Claude Code to revise or discard: (1) fails the city-specific gate — every source and rule is GTA-wide/Ontario-wide (TREB case, GTA Market Watch, MLS HPI, RECO) with no City of Toronto-specific rules, 416 data, or local details that change the advice, so it could run on Markham or North York with a find-and-replace; (2) meta description is 157 characters (limit is 155); (3) weak on the "genuinely useful even if Google did not exist" test — spends three paragraphs on 2016–2018 court history and general advice with 6 repetitive FAQs instead of concrete Toronto-specific guidance on using VOW sold portals and interpreting Toronto comparables.
