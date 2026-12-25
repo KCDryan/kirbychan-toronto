@@ -200,3 +200,19 @@ Assigned from Kirby's Nov 3 Toronto keyword queue (target query fixed by the bri
 ## Next step
 
 Flip each draft to `draft: false` on its publish date, tick the topic in `BLOG-TOPICS.md` and add a line here marking it published.
+
+## 2 more topics, drafted 2026-12-25
+
+Chosen under the Dec 21 editorial guidelines rather than the day rota. Neither reuses a query held by a post, guide or page.
+
+### 15. Short-term rental rules in Toronto for buyers
+- **Used:** drafted 2026-12-25 as `short-term-rental-rules-toronto` (draft, published date 2026-12-26).
+- **Gap:** the care home post and the investor guide mention short-term rentals in one line each. Nothing explains how the City's principal residence bylaw applies to a condo, a house with a suite, a multiplex or a second property, the 180-night count or the one-year bar after a revoked or cancelled registration.
+- **Links:** /investment-property-toronto/, /buyers/, /blog/condo-status-certificate-toronto/, /blog/toronto-vacant-home-tax-declaration/, /blog/legal-basement-apartment-toronto/
+- **Do not:** state the CRA non-compliant expense rule (not verified this run) or any short-term rental income figure.
+
+### 16. Blocked sewer drain in Toronto: who fixes what
+- **Used:** drafted 2026-12-25 as `blocked-sewer-drain-toronto` (draft, published date 2026-12-29).
+- **Gap:** `basement-flooding-subsidy-toronto` covers the subsidy and flood protection. Nothing covers the City and owner split of the sewer service line, the 311 investigation steps or the cleanout requirement.
+- **Links:** /buyers/, /blog/basement-flooding-subsidy-toronto/, /blog/closing-costs-buying-home-toronto/
+- **Do not:** state a City drain grant for tree roots (no current primary source), plumber or camera inspection prices or repair times beyond the City's "several hours or up to two days".
