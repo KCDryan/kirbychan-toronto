@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-24T17:41:27.643Z",
+  "updated": "2026-12-25T17:40:41.369Z",
   "toronto": {
-    "total": 7166,
-    "bungalow": 481,
-    "condo": 4013,
-    "townhouse": 645,
-    "house": 2169
+    "total": 7130,
+    "bungalow": 476,
+    "condo": 3998,
+    "townhouse": 642,
+    "house": 2153
   },
   "areas": {
     "downtown-waterfront": {
-      "total": 657,
+      "total": 650,
       "bungalow": 0,
-      "condo": 629,
+      "condo": 622,
       "townhouse": 11,
       "house": 2
     },
     "willowdale": {
-      "total": 293,
+      "total": 292,
       "bungalow": 13,
       "condo": 192,
-      "townhouse": 27,
+      "townhouse": 26,
       "house": 71
     },
     "bayview-village": {
-      "total": 156,
+      "total": 155,
       "bungalow": 12,
-      "condo": 107,
+      "condo": 106,
       "townhouse": 11,
       "house": 36
     },
@@ -72,9 +72,9 @@
       "house": 13
     },
     "yonge-eglinton": {
-      "total": 152,
+      "total": 151,
       "bungalow": 0,
-      "condo": 133,
+      "condo": 132,
       "townhouse": 4,
       "house": 11
     },
@@ -107,16 +107,16 @@
       "house": 29
     },
     "agincourt": {
-      "total": 94,
+      "total": 96,
       "bungalow": 3,
-      "condo": 52,
+      "condo": 54,
       "townhouse": 9,
       "house": 26
     },
     "mimico": {
-      "total": 234,
+      "total": 235,
       "bungalow": 4,
-      "condo": 191,
+      "condo": 192,
       "townhouse": 12,
       "house": 19
     },
@@ -128,11 +128,11 @@
       "house": 41
     },
     "high-park": {
-      "total": 65,
+      "total": 63,
       "bungalow": 1,
-      "condo": 45,
+      "condo": 44,
       "townhouse": 0,
-      "house": 13
+      "house": 12
     }
   },
   "complete": true
