@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-26T16:50:11.609Z",
+  "updated": "2026-12-27T17:21:10.706Z",
   "toronto": {
-    "total": 7109,
-    "bungalow": 473,
-    "condo": 3988,
+    "total": 7089,
+    "bungalow": 472,
+    "condo": 3976,
     "townhouse": 641,
-    "house": 2145
+    "house": 2138
   },
   "areas": {
     "downtown-waterfront": {
-      "total": 649,
+      "total": 645,
       "bungalow": 0,
-      "condo": 621,
+      "condo": 617,
       "townhouse": 11,
       "house": 2
     },
     "willowdale": {
-      "total": 291,
+      "total": 293,
       "bungalow": 13,
-      "condo": 191,
+      "condo": 193,
       "townhouse": 26,
       "house": 71
     },
@@ -37,9 +37,9 @@
       "house": 22
     },
     "the-annex": {
-      "total": 164,
+      "total": 163,
       "bungalow": 0,
-      "condo": 130,
+      "condo": 129,
       "townhouse": 9,
       "house": 17
     },
@@ -51,9 +51,9 @@
       "house": 46
     },
     "don-mills": {
-      "total": 104,
+      "total": 103,
       "bungalow": 9,
-      "condo": 53,
+      "condo": 52,
       "townhouse": 3,
       "house": 44
     },
@@ -72,17 +72,17 @@
       "house": 11
     },
     "yonge-eglinton": {
-      "total": 151,
+      "total": 150,
       "bungalow": 0,
-      "condo": 132,
+      "condo": 131,
       "townhouse": 4,
       "house": 11
     },
     "riverdale": {
-      "total": 59,
+      "total": 58,
       "bungalow": 0,
       "condo": 26,
-      "townhouse": 18,
+      "townhouse": 17,
       "house": 9
     },
     "guildwood": {
@@ -100,16 +100,16 @@
       "house": 15
     },
     "danforth": {
-      "total": 30,
+      "total": 29,
       "bungalow": 4,
       "condo": 0,
-      "townhouse": 1,
+      "townhouse": 0,
       "house": 28
     },
     "agincourt": {
-      "total": 95,
+      "total": 96,
       "bungalow": 3,
-      "condo": 53,
+      "condo": 54,
       "townhouse": 9,
       "house": 26
     },
@@ -121,18 +121,18 @@
       "house": 19
     },
     "islington-village": {
-      "total": 192,
+      "total": 191,
       "bungalow": 7,
-      "condo": 130,
+      "condo": 129,
       "townhouse": 16,
       "house": 41
     },
     "high-park": {
-      "total": 62,
+      "total": 61,
       "bungalow": 1,
       "condo": 43,
       "townhouse": 0,
-      "house": 12
+      "house": 11
     }
   },
   "complete": true
