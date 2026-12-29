@@ -444,3 +444,7 @@ One entry per blog run, newest at the bottom. See `BLOG-PLAYBOOK.md`, section 9.
 - lead-water-pipes-toronto-house: replaced the photo (previously "150 and 152 Lansdowne Avenue, Toronto.jpg" by Qviri, two specific private homes) with "Copper Water Pipes and Water Line Shutoff.jpg" by Tony Webster, CC BY 2.0, Wikimedia Commons; new imageAlt has no street name or house number. Body checked: no street or address tied to the photo.
 - blocked-sewer-drain-toronto: replaced the photo (previously "Blocked floor drain.jpg" by Sgconlaw, part of a person visible) with "Drain hole in the office garage.jpg" by Ser Amantio di Nicolao, CC0, Wikimedia Commons; updated imageAlt.
 - Both remain draft: true. Nothing published or sent to IndexNow.
+
+## 2026-12-29, published lead-water-pipes-toronto-house
+
+- 2026-12-29: published `lead-water-pipes-toronto-house` (commit 3f3bc0d) after Claude replaced the photo and alt text in a4f2017. City of Toronto lead pipe figures (mid-1950s, 30 business days, two-week processing, 12-week replacement) re-checked on toronto.ca and matched. `npm run verify` exited 0. Live HTTP 200, in sitemap, own photo, first on `/blog/`. IndexNow: 200. 2 drafts left (fewer than 6): `short-term-rental-rules-toronto`, `blocked-sewer-drain-toronto`.
