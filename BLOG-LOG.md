@@ -438,3 +438,9 @@ One entry per blog run, newest at the bottom. See `BLOG-PLAYBOOK.md`, section 9.
 
 - 2026-12-29: held `lead-water-pipes-toronto-house` (earliest queued draft, planned 2026-12-21); not published, nothing flipped, not sent to IndexNow. Editorial gate passed (Toronto-specific City program, answers the question up front, checklist and buyer questions, sources section), title 49 chars, description 147 chars, internal links all 200, photo unique with a credit.
 - Needs owner attention: the `imageAlt` names a street ("Two older detached red brick houses on Lansdowne Avenue in Toronto..."), which breaks the no street names or house numbers rule for alt text. The photo itself is "150 and 152 Lansdowne Avenue, Toronto.jpg" (Qviri), an identifiable pair of private homes by address; Claude Code should remove the street name from the alt text and consider swapping to a photo that does not identify specific houses. Also set a new published date when releasing. 3 drafts left (fewer than 6): `lead-water-pipes-toronto-house`, `short-term-rental-rules-toronto`, `blocked-sewer-drain-toronto`.
+
+## 2026-12-29, draft photo fixes (Claude Code): lead-water-pipes-toronto-house and blocked-sewer-drain-toronto
+
+- lead-water-pipes-toronto-house: replaced the photo (previously "150 and 152 Lansdowne Avenue, Toronto.jpg" by Qviri, two specific private homes) with "Copper Water Pipes and Water Line Shutoff.jpg" by Tony Webster, CC BY 2.0, Wikimedia Commons; new imageAlt has no street name or house number. Body checked: no street or address tied to the photo.
+- blocked-sewer-drain-toronto: replaced the photo (previously "Blocked floor drain.jpg" by Sgconlaw, part of a person visible) with "Drain hole in the office garage.jpg" by Ser Amantio di Nicolao, CC0, Wikimedia Commons; updated imageAlt.
+- Both remain draft: true. Nothing published or sent to IndexNow.
