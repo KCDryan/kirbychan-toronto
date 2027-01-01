@@ -216,3 +216,19 @@ Chosen under the Dec 21 editorial guidelines rather than the day rota. Neither r
 - **Gap:** `basement-flooding-subsidy-toronto` covers the subsidy and flood protection. Nothing covers the City and owner split of the sewer service line, the 311 investigation steps or the cleanout requirement.
 - **Links:** /buyers/, /blog/basement-flooding-subsidy-toronto/, /blog/closing-costs-buying-home-toronto/
 - **Do not:** state a City drain grant for tree roots (no current primary source), plumber or camera inspection prices or repair times beyond the City's "several hours or up to two days".
+
+## 2 more topics, drafted 2027-01-01
+
+Chosen under the Dec 21 editorial guidelines. Neither reuses a query held by a post, guide or page.
+
+### 17. Toronto property tax refund after demolition, fire or renovation
+- **Used:** drafted 2027-01-01 as `property-tax-refund-demolition-toronto` (draft, published date 2027-01-05).
+- **Gap:** no post covers section 323 of the City of Toronto Act (cancellation, reduction or refund after a building is razed, made unusable or kept empty by renovations for three months or more), the City's form, formula or deadline.
+- **Links:** /blog/toronto-property-tax/, /blog/toronto-vacant-home-tax-declaration/, /blog/willowdale-real-estate/, /upsizing-toronto/
+- **Do not:** estimate MPAC's reduced assessment as typical, give refund sizes as typical or state 2027 tax rates before the February budget.
+
+### 18. Buying a ravine lot in Toronto
+- **Used:** drafted 2027-01-01 as `ravine-lot-toronto` (draft, published date 2027-01-07).
+- **Gap:** the Riverdale and Don Mills posts and the private tree post mention the ravine bylaw in passing. Nothing covers the map check, the application package, the 2027 ravine fees or TRCA's permit and buyer letter.
+- **Links:** /blog/toronto-private-tree-permit/, /blog/willowdale-real-estate/, /buyers/
+- **Do not:** quote TRCA fees, approval odds or professional report prices, or name O. Reg. 166/06 (replaced by O. Reg. 41/24).

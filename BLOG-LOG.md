@@ -453,3 +453,60 @@ One entry per blog run, newest at the bottom. See `BLOG-PLAYBOOK.md`, section 9.
 
 - 2026-12-31: published `short-term-rental-rules-toronto` (commit abd3063; planned 2026-12-26). Editorial gate passed (Toronto principal residence bylaw, answer up front, decision table, worked 180-night example, pre-offer checklist, sources section). Title 52 chars, description 154 chars, alt text has no street name or house number, all 5 internal links returned 200, photo unique (Chicken4War, CC BY-SA 4.0) with a credit. Re-checked on toronto.ca today: Operators/Hosts page (still modified September 16, 2026) shows the $390 2026 fee, 6% MAT quarterly, 180 nights, three bedrooms and one fewer advertised, 28 days, Ontario licence or photo card plus two documents, January 2025 inspections, 30-day processing, one-year bar after revocation or cancellation, fines $1,000/$700/$100,000/$10,000; 10 Things page unchanged; Vacant Home Tax (modified December 22, 2026) 3%, 30-day lease and six-month test. No 2027 fee posted yet. `npm run verify` exited 0. Live HTTP 200, in `sitemap-0.xml`, own photo as og:image and blog card, first on `/blog/`. IndexNow: 200. 1 draft left (fewer than 6): `blocked-sewer-drain-toronto`.
 
+
+## 2027-01-01, weekly draft run (Claude Code)
+
+- Read the Dec 21 editorial guidelines in full, then BLOG-PLAYBOOK.md, AGENT-BLOG-GUIDE.md, BLOG-TOPICS.md, research/toronto-blog-map.md, the check scripts and recent posts. Compared every candidate with all live posts, the queued draft, the guides, service pages and neighbourhood guides (quick posts not read or counted). Two topics passed; the third slot (2027-01-09) is left empty on purpose
+
+### Queue
+
+| Slug | Intended date | Topic |
+| --- | --- | --- |
+| blocked-sewer-drain-toronto | 2026-12-29 (next slot, Sat Jan 2) | Who fixes a blocked sewer drain in Toronto (existing draft, untouched) |
+| property-tax-refund-demolition-toronto | 2027-01-05 (Tue) | Claiming back part of 2026 Toronto property tax after a demolition, fire or renovation of three months or more (City of Toronto Act s. 323), deadline March 2, 2027 per the City |
+| ravine-lot-toronto | 2027-01-07 (Thu) | Buying a Toronto house on a ravine lot: the City's Ravine and Natural Feature Protection map, what needs a permit, the new 2027 ravine permit fees and TRCA's separate permit and buyer letter |
+
+### property-tax-refund-demolition-toronto
+
+- Title "Toronto Property Tax Refund After Demolition or Renovation" (58), description 152, H1 75, category costs-and-taxes. Useful element: qualifying-situations table with the evidence the City's form asks for, a hypothetical worked calculation using the City's own formula (assessment reduction $300,000 × 0.767311% × 122 ÷ 365 = $769.41; 92 days = $580.21; full-year tax on $1,000,000 = $7,673.11, all recalculated), step-by-step filing and a renovation evidence checklist
+- Why it passes: section 323 is in the City of Toronto Act (Toronto-only legislation), filed with Toronto Revenue Services and decided by the City's General Government Committee. No post covers it: toronto-property-tax covers rates, relief and MPAC reconsideration; first-property-tax-bill covers the first bill; willowdale-real-estate covers demolition permits but not the tax. Timely: 2026 applications are due early 2027
+- Sources opened today: toronto.ca Property Assessment & Appeals (modified December 31, 2026: 2027 assessment still January 1, 2016 value, "Deadline to apply for the 2026 tax year: March 2, 2027", revtxap@toronto.ca); City form 9749 Cancellation, Reduction or Refund of Property Taxes (deadline wording, MPAC and GGC process, 35-day ARB appeal, September 30 and October 21 dates, reduction formula, evidence per ground, mail/fax/counter submission); City of Toronto Act, 2006 s. 323 via e-Laws (current to December 10, 2026: grounds (a) to (h) incl. (h) three-month renovations, who may apply, last day of February, council decision by September 30, 14-day notice, restoration of taxes under (13)); O. Reg. 121/07 s. 37.1 (the renovation exclusion applies only to commercial/industrial vacant-unit property, so not mentioned); toronto.ca Rates page (modified December 31, 2026: 2026 residential 0.767311% = 0.605295 + 0.153000 + 0.009016; 2027 rates set at the February budget); Vacant Home Tax page (modified December 22, 2026: six-month renovation exemption with permits and no unnecessary delay, vacant land without a structure needs no declaration, April 30, 2027)
+- Deadline note: the Act says the last day of February (February 28, 2027 is a Sunday); the City's page says March 2, 2027. The post states the City's date, notes the Act and suggests filing by Friday, February 26
+- Left out: MPAC's method for the reduced assessment, typical refund sizes, whether taxes on the new house are billed by supplementary or omitted assessment (not re-verified today), treatment of renovations that span December 31 (post tells readers to ask the Appeals Unit)
+- Photo: "LinkBelt 210X2 Demolition.JPG" by Alindon, CC BY 3.0, Wikimedia Commons (June 2008, Houston), https://commons.wikimedia.org/wiki/File:LinkBelt_210X2_Demolition.JPG. Cropped 3008 by 2000 to 3:2, resized to 1920 by 1280, about 377 KB. No house number, plate or face (operator behind tinted glass, not identifiable); demolition company and equipment brand names are printed on the machine. Alt text does not claim Toronto
+
+### ravine-lot-toronto
+
+- Title "Buying a Ravine Lot in Toronto: Permits and 2027 Fees" (53), description 150, H1 68, category buying. Useful element: two-step map check, a decision table of common plans (tree, deck/pool/retaining wall, regrading, yard waste, addition, pruning) against the City bylaw and TRCA, the 2027 fee table, a hypothetical fee example (2 × $267.97 + $560.06 = $1,096.00, plus $583.00 per required planting as a refundable guarantee) and a before-offer checklist
+- Why it passes: Chapter 658 and its map are City of Toronto rules, the fees are new as of January 2027 and TRCA's buyer letter timing (two weeks, no obligation to meet offer deadlines) changes how a buyer sets conditions. Existing coverage is one paragraph each in riverdale-toronto-real-estate and don-mills-real-estate-vs-leaside and one line in toronto-private-tree-permit (which is about 30 cm private trees); none covers the map steps, the application package, fees or TRCA
+- Sources opened today: toronto.ca When to Apply for a Tree or Ravine Permit (modified November 26, 2026: four prohibited activities, map steps, TRCA role, CoA review, pruning, 100 per cent dead trees, permit exceptions); How to Apply for a Tree or Ravine Permit (modified January 1, 2027: fees effective January 1, 2027, non-refundable, updated annually, application package, 12 m arborist scope, 10 m top-of-bank cross-sections, geotechnical report, RNFP line on open data or $81.57 plus HST 2022 fee, 416-392-2513, rnfp@toronto.ca, $583.00 guarantee per tree and its release); City 2027 Ravine and Natural Feature Permit Application form 41-0085 2027-01 (same five fees); Tree Bylaw Review (modified January 1, 2027: new ravine fees as of January 2027, Distinctive Tree over 61 cm since September 1, 2026); TRCA Permit Applications (Conservation Authorities Act, O. Reg. 41/24, development activity definition, TRCA permit before building permit, two-year permits extendable to five); TRCA Solicitor or Realtor Inquiries (official letter contents, two weeks, expedite fee, no obligation to meet real estate deadlines); TRCA Property Inquiries (Regulated Area Search approximate, 5 Shoreham Drive counter); TRCA Administrative Review Fees (fee set by planner)
+- Left out: TRCA dollar fees, the City form's reference to "Fill Regulation 166/06" (revoked and replaced by O. Reg. 41/24 per TRCA), approval odds, arborist, surveyor and geotechnical prices, which neighbourhoods have ravine lots
+- Photo: "Moore Park Ravine - 20230115.jpg" by Sikander Iqbal, CC BY-SA 4.0, Wikimedia Commons (January 15, 2023), https://commons.wikimedia.org/wiki/File:Moore_Park_Ravine_-_20230115.jpg. Cropped from 3072 by 4080 portrait to 3:2, resized to 1920 by 1280, about 673 KB. Public ravine trail, no homes; a few distant walkers are small silhouettes and not identifiable
+
+### Photo uniqueness
+
+- Compared source URLs and titles in photo-credits.json on the North York, Toronto and Markham sites (126 entries) and md5 checksums of every image under src/assets on all three sites: no match. The North York job's uncommitted changes at check time were two .mdx drafts and no photos (re-checked before finishing)
+
+### Topics considered and skipped
+
+- Adding a spouse or family member to title (land transfer tax): Toronto Municipal Code § 760-14 exempts whatever the Land Transfer Tax Act exempts, so the Toronto version would be an Ontario post with the MLTT rate added. Improvement for land-transfer-tax-toronto: one short section saying the City's MLTT follows the provincial exemptions (§ 760-14) and that tax on a partial transfer is worked out on the consideration, verified against the Land Transfer Tax Act before it is added
+- Checking the TDSB school for an address before buying: realtor-ca-toronto and the relocating guide already give the verify-with-the-board step; the TDSB admission procedure (PR518) was only found as a 2021 copy and no current TDSB page on redirects from full schools was found
+- Toronto fence bylaw (Chapter 447): weak fit for buyers and sellers and no current toronto.ca fence page found today, only Community Council staff reports
+- Property standards orders when buying or selling: open-building-permit-toronto-selling-house already covers the Property Information Report, which lists outstanding Property Standards orders; the rest is provincial
+- Rental Renovation Licence for buyers of tenanted houses: covered by /investment-property-toronto/ and the investors service page
+- Minor variance costs: covered by willowdale-real-estate (see refresh note below)
+
+### Refresh checks (TASK 2)
+
+- blocked-sewer-drain-toronto (queued, untouched): no TRREB figures, fees or rates. Re-read today: Blocked or Backed-Up Basement Drain page still "Date modified: December 3, 2026" (four hours, property line split, cleanout, 18 or older, several hours to two days, Natural Gas Sewer Safety Inspection, tenants contact landlord); November 2026 infographic returns 200 and still has the four-inch cleanout and P-trap lines; Basement Flooding page modified November 18, 2026. All match
+- TRREB December 2026 market data: not relevant, since no queued draft cites TRREB
+- New drafts use figures current today: 2026 tax rate (the City says 2027 rates are set at the February budget) and the 2027 ravine fees
+- Live posts not edited (out of scope), needing owner attention:
+  - toronto-vacant-home-tax-declaration says the deadline to dispute a 2025 bill is December 31, 2026. The City's page (modified December 22, 2026) now says "The deadline to dispute your 2025 VHT bill is July 2, 2027"
+  - toronto-private-tree-permit line 58 says ravine permits have their own application fees "since September 1, 2026". The City says the new ravine fees apply as of January 2027 (How to Apply page modified January 1, 2027); tree permit fees were also updated effective January 1, 2027. Could link the new ravine-lot post once it is live
+  - willowdale-real-estate quotes 2026 Committee of Adjustment fees ($5,011.08). Check the City's fee page for 2027 amounts
+
+### Checks
+
+- npm run verify with both new drafts temporarily set to draft: false and published 2027-01-01 (check-blog fails future dates): exit 0 (style, blog 55 posts, photos 56, translations, tina lock, astro check 0 errors, build, links: no broken internal links, thin, post-person). Then draft: true and the intended dates were restored and verify was run again (result in the run report)
+- Nothing was published, committed, pushed or sent to IndexNow
